@@ -8,15 +8,15 @@
      `lcd.print("Color_Name / Displayed on arduino screen");`<br>
      `delay(1000);`<br>
    `}`<br>
+**To get the maximum and minimum value just look at the console<br><br>**
 **EXAMPLE**<br>
 
 `  if (53 < red && red < 69 &&  40 < green && green < 60 && 23 < blue && blue < 35)`<br>
     `{`<br>
-      `Serial.println("Azul");`<br>
+      `Serial.println("Blue");`<br>
       `lcd.setBacklight(HIGH);`<br>
       `lcd.setCursor(5,1);`<br>
-      `lcd.print("Azul");`<br>
+      `lcd.print("Blue");`<br>
       `delay(1000);`<br>
-    `}`<br>
- *To get the maximum and minimum value just look at the console*<br><br>
+    `}`<br><br>
  After the first color in place of the "if" use "else if"after the first color in place of the "if" use "else if"
