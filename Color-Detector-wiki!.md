@@ -1,4 +1,3 @@
-# Color Detector wiki!<br>
 * ## **HOW TO REGISTER COLOR** </br>
 
 ` if (minimum value < red && red < maximum value && minimum value < green && green < maximum value && minimum value < blue && maximum value < blue )`<br>
